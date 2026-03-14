@@ -1,0 +1,1 @@
+ALTER TABLE launch ADD COLUMN IF NOT EXISTS test_plan_id BIGINT;
