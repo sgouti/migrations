@@ -1,0 +1,2 @@
+ALTER TABLE issue
+    ADD COLUMN IF NOT EXISTS analysis_source VARCHAR(16);
